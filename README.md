@@ -122,26 +122,26 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 <!-- AUTO:INDEX -->
 | Repo | Bahasa | ★ | Live | Update |
 |---|---|---:|---|---|
-| [`opencode-android-improved`](https://github.com/Ikyletwar/opencode-android-improved) | Kotlin | 0 | — | 20j lalu |
-| [`advanced-web-timer`](https://github.com/Ikyletwar/advanced-web-timer) | HTML | 0 | [live](https://ikyletwar.github.io/advanced-web-timer/) | 1h lalu |
-| [`volume-booster-speed-control`](https://github.com/Ikyletwar/volume-booster-speed-control) | HTML | 0 | [live](https://ikyletwar.github.io/volume-booster-speed-control/) | 1h lalu |
-| [`piano-salamander-88`](https://github.com/Ikyletwar/piano-salamander-88) | HTML | 0 | [live](https://ikyletwar.github.io/piano-salamander-88/) | 1h lalu |
-| [`wa-bot-lowlatency`](https://github.com/Ikyletwar/wa-bot-lowlatency) | JavaScript | 0 | — | 1h lalu |
-| [`ritu-kalistenik-dashboard`](https://github.com/Ikyletwar/ritu-kalistenik-dashboard) | JavaScript | 0 | [live](https://ikyletwar.github.io/ritu-kalistenik-dashboard/) | 4h lalu |
-| [`anatomy-atlas`](https://github.com/Ikyletwar/anatomy-atlas) | JavaScript | 0 | [live](https://ikyletwar.github.io/anatomy-atlas/) | 5h lalu |
-| [`alkitab-ayt`](https://github.com/Ikyletwar/alkitab-ayt) | JavaScript | 0 | [live](https://ikyletwar.github.io/alkitab-ayt/) | 6h lalu |
-| [`ectomorph-blueprint`](https://github.com/Ikyletwar/ectomorph-blueprint) | HTML | 0 | [live](https://ikyletwar.github.io/ectomorph-blueprint/) | 7h lalu |
-| [`web-audio-piano`](https://github.com/Ikyletwar/web-audio-piano) | HTML | 0 | [live](https://ikyletwar.github.io/web-audio-piano/) | 7h lalu |
-| [`grand-piano-88`](https://github.com/Ikyletwar/grand-piano-88) | JavaScript | 0 | [live](https://ikyletwar.github.io/grand-piano-88/) | 8h lalu |
-| [`speedlab`](https://github.com/Ikyletwar/speedlab) | JavaScript | 0 | [live](https://Ikyletwar.github.io/speedlab/) | 8h lalu |
-| [`apex-circuit-01`](https://github.com/Ikyletwar/apex-circuit-01) | JavaScript | 0 | [live](https://Ikyletwar.github.io/apex-circuit-01/) | 8h lalu |
-| [`grup-mbr-tjkt`](https://github.com/Ikyletwar/grup-mbr-tjkt) | HTML | 0 | [live](https://ikyletwar.github.io/grup-mbr-tjkt/) | 8h lalu |
-| [`do-you-mind-lyrics`](https://github.com/Ikyletwar/do-you-mind-lyrics) | HTML | 0 | [live](https://ikyletwar.github.io/do-you-mind-lyrics/) | 9h lalu |
-| [`putra-lordian`](https://github.com/Ikyletwar/putra-lordian) | HTML | 0 | [live](https://ikyletwar.github.io/putra-lordian/) | 10h lalu |
-| [`open-motion`](https://github.com/Ikyletwar/open-motion) | JavaScript | 0 | [live](https://ikyletwar.github.io/open-motion/) | 16h lalu |
-| [`netmon`](https://github.com/Ikyletwar/netmon) | HTML | 0 | — | 25h lalu |
-| [`natal-grabber`](https://github.com/Ikyletwar/natal-grabber) | HTML | 0 | — | 26h lalu |
-| [`animehub`](https://github.com/Ikyletwar/animehub) | JavaScript | 0 | — | 28h lalu |
+| [`opencode-android-improved`](https://github.com/Ikyletwar/opencode-android-improved) | Kotlin | 0 | — | 1h lalu |
+| [`advanced-web-timer`](https://github.com/Ikyletwar/advanced-web-timer) | HTML | 0 | [live](https://ikyletwar.github.io/advanced-web-timer/) | 2h lalu |
+| [`volume-booster-speed-control`](https://github.com/Ikyletwar/volume-booster-speed-control) | HTML | 0 | [live](https://ikyletwar.github.io/volume-booster-speed-control/) | 2h lalu |
+| [`piano-salamander-88`](https://github.com/Ikyletwar/piano-salamander-88) | HTML | 0 | [live](https://ikyletwar.github.io/piano-salamander-88/) | 2h lalu |
+| [`wa-bot-lowlatency`](https://github.com/Ikyletwar/wa-bot-lowlatency) | JavaScript | 0 | — | 2h lalu |
+| [`ritu-kalistenik-dashboard`](https://github.com/Ikyletwar/ritu-kalistenik-dashboard) | JavaScript | 0 | [live](https://ikyletwar.github.io/ritu-kalistenik-dashboard/) | 5h lalu |
+| [`anatomy-atlas`](https://github.com/Ikyletwar/anatomy-atlas) | JavaScript | 0 | [live](https://ikyletwar.github.io/anatomy-atlas/) | 6h lalu |
+| [`alkitab-ayt`](https://github.com/Ikyletwar/alkitab-ayt) | JavaScript | 0 | [live](https://ikyletwar.github.io/alkitab-ayt/) | 7h lalu |
+| [`ectomorph-blueprint`](https://github.com/Ikyletwar/ectomorph-blueprint) | HTML | 0 | [live](https://ikyletwar.github.io/ectomorph-blueprint/) | 8h lalu |
+| [`web-audio-piano`](https://github.com/Ikyletwar/web-audio-piano) | HTML | 0 | [live](https://ikyletwar.github.io/web-audio-piano/) | 8h lalu |
+| [`grand-piano-88`](https://github.com/Ikyletwar/grand-piano-88) | JavaScript | 0 | [live](https://ikyletwar.github.io/grand-piano-88/) | 9h lalu |
+| [`speedlab`](https://github.com/Ikyletwar/speedlab) | JavaScript | 0 | [live](https://Ikyletwar.github.io/speedlab/) | 9h lalu |
+| [`apex-circuit-01`](https://github.com/Ikyletwar/apex-circuit-01) | JavaScript | 0 | [live](https://Ikyletwar.github.io/apex-circuit-01/) | 9h lalu |
+| [`grup-mbr-tjkt`](https://github.com/Ikyletwar/grup-mbr-tjkt) | HTML | 0 | [live](https://ikyletwar.github.io/grup-mbr-tjkt/) | 9h lalu |
+| [`do-you-mind-lyrics`](https://github.com/Ikyletwar/do-you-mind-lyrics) | HTML | 0 | [live](https://ikyletwar.github.io/do-you-mind-lyrics/) | 10h lalu |
+| [`putra-lordian`](https://github.com/Ikyletwar/putra-lordian) | HTML | 0 | [live](https://ikyletwar.github.io/putra-lordian/) | 11h lalu |
+| [`open-motion`](https://github.com/Ikyletwar/open-motion) | JavaScript | 0 | [live](https://ikyletwar.github.io/open-motion/) | 17h lalu |
+| [`netmon`](https://github.com/Ikyletwar/netmon) | HTML | 0 | — | 26h lalu |
+| [`natal-grabber`](https://github.com/Ikyletwar/natal-grabber) | HTML | 0 | — | 27h lalu |
+| [`animehub`](https://github.com/Ikyletwar/animehub) | JavaScript | 0 | — | 29h lalu |
 | [`MinimapViewer`](https://github.com/Ikyletwar/MinimapViewer) | Kotlin | 0 | — | 1bl lalu |
 | [`szax-launcher-re`](https://github.com/Ikyletwar/szax-launcher-re) | Python | 0 | — | 1bl lalu |
 | [`nilai-akhir-smk`](https://github.com/Ikyletwar/nilai-akhir-smk) | CSS | 0 | [live](https://ikyletwar.github.io/nilai-akhir-smk/) | 1bl lalu |
@@ -197,5 +197,5 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 <img src="assets/footer.svg" width="100%" alt="Dibuat dengan niat, dirapikan dengan teliti. Hizkia Letwar — Nihongo-Web — Maluku Tengah" />
 
 <p align="center"><sub>Diperbarui otomatis dari data publik GitHub · <!-- AUTO:STAMP -->
-`last sync 2026-12-05 11:58 UTC`
+`last sync 2026-12-06 11:55 UTC`
 <!-- /AUTO:STAMP --></sub></p>
