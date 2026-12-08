@@ -195,7 +195,8 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
   <a href="https://ikyletwar.github.io/personal-website-v2/"><img src="assets/icons/arrow.svg" width="16" height="16" alt="" />&nbsp; Portfolio</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://ikyletwar.github.io/nihongo-quest/"><img src="assets/icons/tool.svg" width="16" height="16" alt="" />&nbsp; Nihongo Quest</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.instagram.com/ikyletwar"><img src="assets/icons/instagram.svg" width="16" height="16" alt="" />&nbsp; Instagram</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@ikyletwar"><img src="assets/icons/tiktok.svg" width="16" height="16" alt="" />&nbsp; TikTok</a>
+  <a href="https://www.tiktok.com/@ikyletwar"><img src="assets/icons/tiktok.svg" width="16" height="16" alt="" />&nbsp; TikTok</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://wa.me/6281227237338"><img src="assets/icons/whatsapp.svg" width="16" height="16" alt="" />&nbsp; WhatsApp</a>
 </p>
 
 <br/>
