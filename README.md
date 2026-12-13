@@ -129,33 +129,33 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 <!-- AUTO:INDEX -->
 | Repo | Bahasa | ★ | Live | Update |
 |---|---|---:|---|---|
-| [`novokos`](https://github.com/Ikyletwar/novokos) | Python | 0 | — | 1h lalu |
-| [`tg-r2-reverser`](https://github.com/Ikyletwar/tg-r2-reverser) | Python | 0 | — | 1h lalu |
-| [`dbesto-masohi`](https://github.com/Ikyletwar/dbesto-masohi) | HTML | 0 | [live](https://ikyletwar.github.io/dbesto-masohi/) | 1h lalu |
-| [`lumen`](https://github.com/Ikyletwar/lumen) | JavaScript | 0 | [live](https://ikyletwar.github.io/lumen/) | 1h lalu |
-| [`jarvis`](https://github.com/Ikyletwar/jarvis) | Python | 0 | — | 1h lalu |
-| [`geany`](https://github.com/Ikyletwar/geany) | Python | 0 | [live](https://ikyletwar.github.io/geany/) | 1h lalu |
-| [`infinix-gt30-pro`](https://github.com/Ikyletwar/infinix-gt30-pro) | HTML | 0 | [live](https://ikyletwar.github.io/infinix-gt30-pro/) | 3h lalu |
-| [`opencode-android-improved`](https://github.com/Ikyletwar/opencode-android-improved) | Kotlin | 0 | — | 3h lalu |
-| [`office-suite-lite`](https://github.com/Ikyletwar/office-suite-lite) | TypeScript | 0 | [live](https://ikyletwar.github.io/office-suite-lite/) | 4h lalu |
-| [`wa-bot-lowlatency`](https://github.com/Ikyletwar/wa-bot-lowlatency) | JavaScript | 0 | — | 4h lalu |
-| [`rumus-latex`](https://github.com/Ikyletwar/rumus-latex) | HTML | 0 | [live](https://ikyletwar.github.io/rumus-latex/) | 5h lalu |
-| [`500-miles-hedy-west`](https://github.com/Ikyletwar/500-miles-hedy-west) | HTML | 0 | [live](https://ikyletwar.github.io/500-miles-hedy-west/) | 5h lalu |
-| [`advanced-web-timer`](https://github.com/Ikyletwar/advanced-web-timer) | HTML | 0 | [live](https://ikyletwar.github.io/advanced-web-timer/) | 8h lalu |
-| [`volume-booster-speed-control`](https://github.com/Ikyletwar/volume-booster-speed-control) | HTML | 0 | [live](https://ikyletwar.github.io/volume-booster-speed-control/) | 8h lalu |
-| [`piano-salamander-88`](https://github.com/Ikyletwar/piano-salamander-88) | HTML | 0 | [live](https://ikyletwar.github.io/piano-salamander-88/) | 8h lalu |
-| [`ritu-kalistenik-dashboard`](https://github.com/Ikyletwar/ritu-kalistenik-dashboard) | JavaScript | 0 | [live](https://ikyletwar.github.io/ritu-kalistenik-dashboard/) | 11h lalu |
-| [`anatomy-atlas`](https://github.com/Ikyletwar/anatomy-atlas) | JavaScript | 0 | [live](https://ikyletwar.github.io/anatomy-atlas/) | 12h lalu |
-| [`alkitab-ayt`](https://github.com/Ikyletwar/alkitab-ayt) | JavaScript | 0 | [live](https://ikyletwar.github.io/alkitab-ayt/) | 14h lalu |
-| [`ectomorph-blueprint`](https://github.com/Ikyletwar/ectomorph-blueprint) | HTML | 0 | [live](https://ikyletwar.github.io/ectomorph-blueprint/) | 14h lalu |
-| [`web-audio-piano`](https://github.com/Ikyletwar/web-audio-piano) | HTML | 0 | [live](https://ikyletwar.github.io/web-audio-piano/) | 15h lalu |
-| [`grand-piano-88`](https://github.com/Ikyletwar/grand-piano-88) | JavaScript | 0 | [live](https://ikyletwar.github.io/grand-piano-88/) | 15h lalu |
-| [`speedlab`](https://github.com/Ikyletwar/speedlab) | JavaScript | 0 | [live](https://Ikyletwar.github.io/speedlab/) | 15h lalu |
-| [`apex-circuit-01`](https://github.com/Ikyletwar/apex-circuit-01) | JavaScript | 0 | [live](https://Ikyletwar.github.io/apex-circuit-01/) | 15h lalu |
-| [`grup-mbr-tjkt`](https://github.com/Ikyletwar/grup-mbr-tjkt) | HTML | 0 | [live](https://ikyletwar.github.io/grup-mbr-tjkt/) | 16h lalu |
-| [`do-you-mind-lyrics`](https://github.com/Ikyletwar/do-you-mind-lyrics) | HTML | 0 | [live](https://ikyletwar.github.io/do-you-mind-lyrics/) | 17h lalu |
-| [`putra-lordian`](https://github.com/Ikyletwar/putra-lordian) | HTML | 0 | [live](https://ikyletwar.github.io/putra-lordian/) | 17h lalu |
-| [`open-motion`](https://github.com/Ikyletwar/open-motion) | JavaScript | 0 | [live](https://ikyletwar.github.io/open-motion/) | 23h lalu |
+| [`novokos`](https://github.com/Ikyletwar/novokos) | Python | 0 | — | 2h lalu |
+| [`tg-r2-reverser`](https://github.com/Ikyletwar/tg-r2-reverser) | Python | 0 | — | 2h lalu |
+| [`dbesto-masohi`](https://github.com/Ikyletwar/dbesto-masohi) | HTML | 0 | [live](https://ikyletwar.github.io/dbesto-masohi/) | 2h lalu |
+| [`lumen`](https://github.com/Ikyletwar/lumen) | JavaScript | 0 | [live](https://ikyletwar.github.io/lumen/) | 2h lalu |
+| [`jarvis`](https://github.com/Ikyletwar/jarvis) | Python | 0 | — | 2h lalu |
+| [`geany`](https://github.com/Ikyletwar/geany) | Python | 0 | [live](https://ikyletwar.github.io/geany/) | 2h lalu |
+| [`infinix-gt30-pro`](https://github.com/Ikyletwar/infinix-gt30-pro) | HTML | 0 | [live](https://ikyletwar.github.io/infinix-gt30-pro/) | 4h lalu |
+| [`opencode-android-improved`](https://github.com/Ikyletwar/opencode-android-improved) | Kotlin | 0 | — | 4h lalu |
+| [`office-suite-lite`](https://github.com/Ikyletwar/office-suite-lite) | TypeScript | 0 | [live](https://ikyletwar.github.io/office-suite-lite/) | 5h lalu |
+| [`wa-bot-lowlatency`](https://github.com/Ikyletwar/wa-bot-lowlatency) | JavaScript | 0 | — | 5h lalu |
+| [`rumus-latex`](https://github.com/Ikyletwar/rumus-latex) | HTML | 0 | [live](https://ikyletwar.github.io/rumus-latex/) | 6h lalu |
+| [`500-miles-hedy-west`](https://github.com/Ikyletwar/500-miles-hedy-west) | HTML | 0 | [live](https://ikyletwar.github.io/500-miles-hedy-west/) | 6h lalu |
+| [`advanced-web-timer`](https://github.com/Ikyletwar/advanced-web-timer) | HTML | 0 | [live](https://ikyletwar.github.io/advanced-web-timer/) | 9h lalu |
+| [`volume-booster-speed-control`](https://github.com/Ikyletwar/volume-booster-speed-control) | HTML | 0 | [live](https://ikyletwar.github.io/volume-booster-speed-control/) | 9h lalu |
+| [`piano-salamander-88`](https://github.com/Ikyletwar/piano-salamander-88) | HTML | 0 | [live](https://ikyletwar.github.io/piano-salamander-88/) | 9h lalu |
+| [`ritu-kalistenik-dashboard`](https://github.com/Ikyletwar/ritu-kalistenik-dashboard) | JavaScript | 0 | [live](https://ikyletwar.github.io/ritu-kalistenik-dashboard/) | 12h lalu |
+| [`anatomy-atlas`](https://github.com/Ikyletwar/anatomy-atlas) | JavaScript | 0 | [live](https://ikyletwar.github.io/anatomy-atlas/) | 13h lalu |
+| [`alkitab-ayt`](https://github.com/Ikyletwar/alkitab-ayt) | JavaScript | 0 | [live](https://ikyletwar.github.io/alkitab-ayt/) | 15h lalu |
+| [`ectomorph-blueprint`](https://github.com/Ikyletwar/ectomorph-blueprint) | HTML | 0 | [live](https://ikyletwar.github.io/ectomorph-blueprint/) | 15h lalu |
+| [`web-audio-piano`](https://github.com/Ikyletwar/web-audio-piano) | HTML | 0 | [live](https://ikyletwar.github.io/web-audio-piano/) | 16h lalu |
+| [`grand-piano-88`](https://github.com/Ikyletwar/grand-piano-88) | JavaScript | 0 | [live](https://ikyletwar.github.io/grand-piano-88/) | 16h lalu |
+| [`speedlab`](https://github.com/Ikyletwar/speedlab) | JavaScript | 0 | [live](https://Ikyletwar.github.io/speedlab/) | 16h lalu |
+| [`apex-circuit-01`](https://github.com/Ikyletwar/apex-circuit-01) | JavaScript | 0 | [live](https://Ikyletwar.github.io/apex-circuit-01/) | 16h lalu |
+| [`grup-mbr-tjkt`](https://github.com/Ikyletwar/grup-mbr-tjkt) | HTML | 0 | [live](https://ikyletwar.github.io/grup-mbr-tjkt/) | 17h lalu |
+| [`do-you-mind-lyrics`](https://github.com/Ikyletwar/do-you-mind-lyrics) | HTML | 0 | [live](https://ikyletwar.github.io/do-you-mind-lyrics/) | 18h lalu |
+| [`putra-lordian`](https://github.com/Ikyletwar/putra-lordian) | HTML | 0 | [live](https://ikyletwar.github.io/putra-lordian/) | 18h lalu |
+| [`open-motion`](https://github.com/Ikyletwar/open-motion) | JavaScript | 0 | [live](https://ikyletwar.github.io/open-motion/) | 24h lalu |
 | [`netmon`](https://github.com/Ikyletwar/netmon) | HTML | 0 | — | 1bl lalu |
 | [`natal-grabber`](https://github.com/Ikyletwar/natal-grabber) | HTML | 0 | — | 1bl lalu |
 | [`animehub`](https://github.com/Ikyletwar/animehub) | JavaScript | 0 | — | 1bl lalu |
@@ -182,7 +182,7 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 | [`zerostream2`](https://github.com/Ikyletwar/zerostream2) | JavaScript | 0 | — | 6bl lalu |
 | [`zerostream`](https://github.com/Ikyletwar/zerostream) | JavaScript | 0 | — | 6bl lalu |
 | [`Personal-Website`](https://github.com/Ikyletwar/Personal-Website) | HTML | 0 | [live](https://ikyletwar.github.io/Personal-Website/) | 6bl lalu |
-| [`Prompt`](https://github.com/Ikyletwar/Prompt) | — | 0 | — | 6bl lalu |
+| [`Prompt`](https://github.com/Ikyletwar/Prompt) | — | 0 | — | 7bl lalu |
 | [`KafeElis`](https://github.com/Ikyletwar/KafeElis) | HTML | 0 | [live](https://ikyletwar.github.io/KafeElis/) | 7bl lalu |
 | [`SIRA`](https://github.com/Ikyletwar/SIRA) | HTML | 0 | [live](https://ikyletwar.github.io/SIRA/) | 8bl lalu |
 | [`StoryForge-AI`](https://github.com/Ikyletwar/StoryForge-AI) | HTML | 0 | [live](https://ikyletwar.github.io/StoryForge-AI/) | 8bl lalu |
@@ -217,5 +217,5 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 <img src="assets/footer.svg" width="100%" alt="Dibuat dengan niat, dirapikan dengan teliti. Hizkia Letwar — Nihongo-Web — Maluku Tengah" />
 
 <p align="center"><sub>Diperbarui otomatis dari data publik GitHub · <!-- AUTO:STAMP -->
-`last sync 2026-12-12 18:15 UTC`
+`last sync 2026-12-13 17:45 UTC`
 <!-- /AUTO:STAMP --></sub></p>
