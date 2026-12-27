@@ -40,7 +40,6 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 | `computerclass` | Situs kelas XI TJKT 1: monokrom, 29 siswa, jadwal, galeri, dan profil creator. | [repo](https://github.com/Ikyletwar/computerclass) · [live](https://ikyletwar.github.io/computerclass/) |
 | `AutoJadwal-SMKN1` | Pelacak jadwal dan direktori guru yang terhubung dengan papan jadwal sekolah. | [repo](https://github.com/Ikyletwar/AutoJadwal-SMKN1) · [live](https://ikyletwar.github.io/AutoJadwal-SMKN1/) |
 | `nilai-akhir-smk` | Kalkulator nilai berbobot, predikat, dan KKM dengan ekspor CSV. | [repo](https://github.com/Ikyletwar/nilai-akhir-smk) · [live](https://ikyletwar.github.io/nilai-akhir-smk/) |
-| `szax-launcher-re` | Analisis alur lisensi APK, patch keyless, catatan packer, dan artefak signed. | [repo](https://github.com/Ikyletwar/szax-launcher-re) |
 
 ## 03 — Cara Kerja
 
