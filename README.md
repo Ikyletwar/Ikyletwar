@@ -38,6 +38,7 @@ Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarm
 | `nihongo-quest` | PWA belajar Jepang offline: kana, kanji, kosakata, grammar, delapan game, dan latihan tulis tangan. | [repo](https://github.com/Ikyletwar/nihongo-quest) · [live](https://ikyletwar.github.io/nihongo-quest/) |
 | `open-motion` | Editor timeline motion graphics di browser, modular, jalan langsung tanpa build step. | [repo](https://github.com/Ikyletwar/open-motion) · [live](https://ikyletwar.github.io/open-motion/) |
 | `computerclass` | Situs kelas XI TJKT 1: monokrom, 29 siswa, jadwal, galeri, dan profil creator. | [repo](https://github.com/Ikyletwar/computerclass) · [live](https://ikyletwar.github.io/computerclass/) |
+| `nihongoeditz` | Platform template CapCut & preset Alight Motion: pilih template, ganti foto, preview, editor, ekspor MP4, dan halaman Creator. | [repo](https://github.com/Ikyletwar/nihongoeditz) · [live](https://nihongoeditz.ikyletwar.workers.dev/) |
 | `AutoJadwal-SMKN1` | Pelacak jadwal dan direktori guru yang terhubung dengan papan jadwal sekolah. | [repo](https://github.com/Ikyletwar/AutoJadwal-SMKN1) · [live](https://ikyletwar.github.io/AutoJadwal-SMKN1/) |
 | `nilai-akhir-smk` | Kalkulator nilai berbobot, predikat, dan KKM dengan ekspor CSV. | [repo](https://github.com/Ikyletwar/nilai-akhir-smk) · [live](https://ikyletwar.github.io/nilai-akhir-smk/) |
 
