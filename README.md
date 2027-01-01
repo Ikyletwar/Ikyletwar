@@ -184,16 +184,16 @@ Tautan dari metadata publik GitHub dan konfigurasi Pages. Daftar ini bukan hasil
 <!-- AUTO:INDEX -->
 | Repo | Bahasa | ★ | Live | Update |
 |---|---|---:|---|---|
-| [`skyglide-mount-olympus`](https://github.com/Ikyletwar/skyglide-mount-olympus) | HTML | 0 | [live](https://ikyletwar.github.io/skyglide-mount-olympus/) | 30m lalu |
-| [`freeride-descent`](https://github.com/Ikyletwar/freeride-descent) | HTML | 0 | [live](https://ikyletwar.github.io/freeride-descent/) | 31m lalu |
-| [`eclipse-tokyo`](https://github.com/Ikyletwar/eclipse-tokyo) | HTML | 0 | [live](https://ikyletwar.github.io/eclipse-tokyo/) | 31m lalu |
-| [`saltline`](https://github.com/Ikyletwar/saltline) | HTML | 0 | [live](https://ikyletwar.github.io/saltline/) | 31m lalu |
-| [`cinderwatch`](https://github.com/Ikyletwar/cinderwatch) | HTML | 0 | [live](https://ikyletwar.github.io/cinderwatch/) | 31m lalu |
-| [`bara-labs`](https://github.com/Ikyletwar/bara-labs) | TypeScript | 0 | — | 1j lalu |
+| [`skyglide-mount-olympus`](https://github.com/Ikyletwar/skyglide-mount-olympus) | HTML | 0 | [live](https://ikyletwar.github.io/skyglide-mount-olympus/) | 5j lalu |
+| [`freeride-descent`](https://github.com/Ikyletwar/freeride-descent) | HTML | 0 | [live](https://ikyletwar.github.io/freeride-descent/) | 5j lalu |
+| [`eclipse-tokyo`](https://github.com/Ikyletwar/eclipse-tokyo) | HTML | 0 | [live](https://ikyletwar.github.io/eclipse-tokyo/) | 5j lalu |
+| [`saltline`](https://github.com/Ikyletwar/saltline) | HTML | 0 | [live](https://ikyletwar.github.io/saltline/) | 5j lalu |
+| [`cinderwatch`](https://github.com/Ikyletwar/cinderwatch) | HTML | 0 | [live](https://ikyletwar.github.io/cinderwatch/) | 5j lalu |
+| [`bara-labs`](https://github.com/Ikyletwar/bara-labs) | TypeScript | 0 | — | 6j lalu |
 | [`cancut-linux-appimage-20261230-194735`](https://github.com/Ikyletwar/cancut-linux-appimage-20261230-194735) | Rust | 0 | — | 1h lalu |
 | [`midnight-circuit`](https://github.com/Ikyletwar/midnight-circuit) | HTML | 0 | [live](https://ikyletwar.github.io/midnight-circuit/) | 2h lalu |
 | [`apollo-coding-assistant`](https://github.com/Ikyletwar/apollo-coding-assistant) | Go | 0 | — | 2h lalu |
-| [`vibepack`](https://github.com/Ikyletwar/vibepack) | Python | 0 | — | 2h lalu |
+| [`vibepack`](https://github.com/Ikyletwar/vibepack) | Python | 0 | — | 3h lalu |
 | [`interactive-experiments`](https://github.com/Ikyletwar/interactive-experiments) | HTML | 0 | [live](https://ikyletwar.github.io/interactive-experiments/) | 3h lalu |
 | [`obsidian-editorial-nle`](https://github.com/Ikyletwar/obsidian-editorial-nle) | TypeScript | 0 | [live](https://ikyletwar.github.io/obsidian-editorial-nle/) | 4h lalu |
 | [`dyson-sphere-core`](https://github.com/Ikyletwar/dyson-sphere-core) | HTML | 0 | [live](https://ikyletwar.github.io/dyson-sphere-core/) | 4h lalu |
@@ -217,10 +217,10 @@ Tautan dari metadata publik GitHub dan konfigurasi Pages. Daftar ini bukan hasil
 | [`ai-vibe-todo-tracker`](https://github.com/Ikyletwar/ai-vibe-todo-tracker) | JavaScript | 0 | — | 13h lalu |
 | [`dsh-strict-mode`](https://github.com/Ikyletwar/dsh-strict-mode) | JavaScript | 0 | — | 13h lalu |
 | [`dsh-plugin-jarvis-core`](https://github.com/Ikyletwar/dsh-plugin-jarvis-core) | JavaScript | 0 | — | 13h lalu |
-| [`quest-log-rpg-todo`](https://github.com/Ikyletwar/quest-log-rpg-todo) | HTML | 0 | [live](https://ikyletwar.github.io/quest-log-rpg-todo/) | 17h lalu |
-| [`solar-system-3d`](https://github.com/Ikyletwar/solar-system-3d) | HTML | 1 | [live](https://ikyletwar.github.io/solar-system-3d/) | 17h lalu |
-| [`ultra-vocal-tuner`](https://github.com/Ikyletwar/ultra-vocal-tuner) | HTML | 0 | [live](https://ikyletwar.github.io/ultra-vocal-tuner/) | 17h lalu |
-| [`novokos`](https://github.com/Ikyletwar/novokos) | Python | 0 | — | 20h lalu |
+| [`quest-log-rpg-todo`](https://github.com/Ikyletwar/quest-log-rpg-todo) | HTML | 0 | [live](https://ikyletwar.github.io/quest-log-rpg-todo/) | 18h lalu |
+| [`solar-system-3d`](https://github.com/Ikyletwar/solar-system-3d) | HTML | 1 | [live](https://ikyletwar.github.io/solar-system-3d/) | 18h lalu |
+| [`ultra-vocal-tuner`](https://github.com/Ikyletwar/ultra-vocal-tuner) | HTML | 0 | [live](https://ikyletwar.github.io/ultra-vocal-tuner/) | 18h lalu |
+| [`novokos`](https://github.com/Ikyletwar/novokos) | Python | 0 | — | 21h lalu |
 | [`dbesto-masohi`](https://github.com/Ikyletwar/dbesto-masohi) | HTML | 0 | [live](https://ikyletwar.github.io/dbesto-masohi/) | 21h lalu |
 | [`lumen`](https://github.com/Ikyletwar/lumen) | JavaScript | 1 | [live](https://ikyletwar.github.io/lumen/) | 21h lalu |
 | [`jarvis`](https://github.com/Ikyletwar/jarvis) | Python | 0 | — | 21h lalu |
@@ -230,8 +230,8 @@ Tautan dari metadata publik GitHub dan konfigurasi Pages. Daftar ini bukan hasil
 | [`wa-bot-lowlatency`](https://github.com/Ikyletwar/wa-bot-lowlatency) | JavaScript | 0 | — | 24h lalu |
 | [`rumus-latex`](https://github.com/Ikyletwar/rumus-latex) | HTML | 1 | [live](https://ikyletwar.github.io/rumus-latex/) | 25h lalu |
 | [`500-miles-hedy-west`](https://github.com/Ikyletwar/500-miles-hedy-west) | HTML | 0 | [live](https://ikyletwar.github.io/500-miles-hedy-west/) | 25h lalu |
-| [`advanced-web-timer`](https://github.com/Ikyletwar/advanced-web-timer) | HTML | 0 | [live](https://ikyletwar.github.io/advanced-web-timer/) | 27h lalu |
-| [`volume-booster-speed-control`](https://github.com/Ikyletwar/volume-booster-speed-control) | HTML | 0 | [live](https://ikyletwar.github.io/volume-booster-speed-control/) | 27h lalu |
+| [`advanced-web-timer`](https://github.com/Ikyletwar/advanced-web-timer) | HTML | 0 | [live](https://ikyletwar.github.io/advanced-web-timer/) | 28h lalu |
+| [`volume-booster-speed-control`](https://github.com/Ikyletwar/volume-booster-speed-control) | HTML | 0 | [live](https://ikyletwar.github.io/volume-booster-speed-control/) | 28h lalu |
 | [`piano-salamander-88`](https://github.com/Ikyletwar/piano-salamander-88) | HTML | 0 | [live](https://ikyletwar.github.io/piano-salamander-88/) | 28h lalu |
 | [`ritu-kalistenik-dashboard`](https://github.com/Ikyletwar/ritu-kalistenik-dashboard) | JavaScript | 0 | [live](https://ikyletwar.github.io/ritu-kalistenik-dashboard/) | 1bl lalu |
 | [`anatomy-atlas`](https://github.com/Ikyletwar/anatomy-atlas) | JavaScript | 0 | [live](https://ikyletwar.github.io/anatomy-atlas/) | 1bl lalu |
@@ -292,5 +292,5 @@ Lihat karya lain melalui portfolio, telusuri source di GitHub, atau hubungi lewa
 <img src="assets/footer.svg" width="100%" alt="Dibuat dengan niat, dirapikan dengan teliti. Hizkia Letwar — Nihongo-Web — Maluku Tengah" />
 
 <p align="center"><sub>Diperbarui otomatis dari data publik GitHub · <!-- AUTO:STAMP -->
-`last sync 2027-01-01 05:53 UTC`
+`last sync 2027-01-01 11:06 UTC`
 <!-- /AUTO:STAMP --></sub></p>
