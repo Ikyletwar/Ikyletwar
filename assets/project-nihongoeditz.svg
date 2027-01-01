@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-label="Nihongoeditz: Ruang untuk kreasi visual. Template, preview, editor, ekspor MP4 dan halaman creator."><style>text{font-family:Arial,Helvetica,sans-serif;fill:#252b27}.label{font-size:17px;letter-spacing:3px;fill:#647264}.title{font-family:Georgia,serif;font-size:46px}.body{font-size:22px;fill:#555e54}</style><rect width="1200" height="284" fill="#f4f1eb"/><path d="M40 60H1160M40 250H1160" stroke="#d4d0c6"/><text x="40" y="43" class="label">04 / SELECTED WORK</text><text x="1160" y="43" text-anchor="end" class="label">WEB / VIDEO TOOLS</text><text x="40" y="128" class="title" style="font-size:54px">Nihongoeditz</text><text x="40" y="177" class="body" style="font-size:26px">Ruang untuk kreasi visual.</text><text x="40" y="215" class="body">Template, preview, editor, ekspor MP4 dan halaman creator.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="Nihongoeditz — Template, preview, editor, dan ekspor MP4. Dari pilihan visual menjadi karya sendiri.">
+  <rect width="1200" height="252" fill="#f4f1eb"/>
+  <path d="M40 251H1160" stroke="#d4d0c6"/>
+  <text x="40" y="43" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="2" fill="#647264">04 / WEB / VIDEO TOOLS</text>
+  <text x="37" y="111" font-family="Georgia,serif" font-size="53" letter-spacing="-1" fill="#252b27">Nihongoeditz</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#555e54">
+    <text x="40" y="160">Template, preview, editor, dan ekspor MP4.</text>
+    <text x="40" y="195">Dari pilihan visual menjadi karya sendiri.</text>
+  </g>
+  <path d="M795 25h365v202H795z" fill="#252e27"/>
+  <g fill="none" stroke="#7d8c7b" stroke-width="1.5"><rect x="843" y="64" width="89" height="130" rx="6" transform="rotate(-8 843 64)"/><rect x="959" y="48" width="100" height="154" rx="6" fill="#303b32"/><path d="m979 172 23-42 18 25 14-16 14 33z" fill="#88967f" stroke="none"/><circle cx="990" cy="86" r="13" fill="#e3e8de" stroke="none"/><circle cx="1095" cy="158" r="25" fill="#647264" stroke="none"/><path d="M1095 144v25m-9-9 9 9 9-9" stroke="#f4f1eb" stroke-width="3"/></g>
+</svg>

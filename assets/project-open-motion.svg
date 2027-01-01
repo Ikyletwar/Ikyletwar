@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-label="Open Motion: Motion graphics di browser. Editor timeline modular, langsung dipakai tanpa build step."><style>text{font-family:Arial,Helvetica,sans-serif;fill:#252b27}.label{font-size:17px;letter-spacing:3px;fill:#647264}.title{font-family:Georgia,serif;font-size:46px}.body{font-size:22px;fill:#555e54}</style><rect width="1200" height="284" fill="#f4f1eb"/><path d="M40 60H1160M40 250H1160" stroke="#d4d0c6"/><text x="40" y="43" class="label">02 / SELECTED WORK</text><text x="1160" y="43" text-anchor="end" class="label">WEB / CREATIVE TOOLS</text><text x="40" y="128" class="title" style="font-size:54px">Open Motion</text><text x="40" y="177" class="body" style="font-size:26px">Motion graphics di browser.</text><text x="40" y="215" class="body">Editor timeline modular, langsung dipakai tanpa build step.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="Open Motion — Motion graphics langsung di browser. Timeline modular, tanpa build step.">
+  <rect width="1200" height="252" fill="#f4f1eb"/>
+  <path d="M40 251H1160" stroke="#d4d0c6"/>
+  <text x="40" y="43" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="2" fill="#647264">02 / WEB / CREATIVE TOOLS</text>
+  <text x="37" y="111" font-family="Georgia,serif" font-size="53" letter-spacing="-1" fill="#252b27">Open Motion</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#555e54">
+    <text x="40" y="160">Motion graphics langsung di browser.</text>
+    <text x="40" y="195">Timeline modular, tanpa build step.</text>
+  </g>
+  <path d="M795 25h365v202H795z" fill="#252e27"/>
+  <g fill="none" stroke="#7d8c7b" stroke-width="1.5"><rect x="837" y="49" width="292" height="154" rx="5"/><path d="M837 147h292M865 169h229M865 185h229M970 139v73"/><rect x="865" y="160" width="98" height="11" fill="#647264" stroke="none"/><rect x="992" y="179" width="94" height="11" fill="#88967f" stroke="none"/><path d="m956 77 49 25-49 25z" fill="#e3e8de" stroke="none"/></g>
+</svg>

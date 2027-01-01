@@ -8,8 +8,7 @@
   <a href="https://ikyletwar.github.io/nihongo-quest/">Nihongo Quest</a>
 </p>
 
-<img src="assets/ticker.svg" width="100%" alt="Web & PWA / Android Kotlin / Alat Sekolah / Reverse Engineering / Offline-first / Editorial UI" />
-
+<img src="assets/ticker.svg" width="100%" alt="Static-first · offline-ready · careful craft" />
 
 > Saya membangun alat kecil yang benar-benar dipakai. Kalau satu file HTML cukup, satu file HTML yang saya kirim.
 
@@ -24,16 +23,16 @@ Benang merahnya sederhana: paham masalahnya, buat versi paling kecil yang jalan,
 Minat lain yang sering muncul: bahasa Jepang, anime dan streaming, catur, antarmuka monokrom, AI di browser, serta analisis keamanan aplikasi.
 
 **Sekarang** — school ops tooling, PWA belajar Jepang, catatan reverse engineering, dan UI vanilla yang rapi.
+
 **Selanjutnya** — pendalaman Android/Compose, empty-state data, dan performance pass.
 
 <br/>
 
 <img src="assets/stats.svg" width="100%" alt="Ringkasan repositori publik dan proyek dengan tautan live, diperbarui otomatis" />
 
-
 ## 02 — Karya Pilihan
 
-Proyek belajar, alat kreatif, dan kebutuhan sekolah. Pilihan berikut menunjukkan jenis masalah yang saya kerjakan; tautan repo dan demo ada di tabel setelah galeri.
+Belajar, berkreasi, dan mengelola kegiatan sekolah. Klik kartu untuk source; demo dan rincian tersedia di bawah. Ilustrasi kartu bersifat skematis, bukan screenshot aplikasi.
 
 <a href="https://github.com/Ikyletwar/nihongo-quest"><img src="assets/project-nihongo-quest.svg" width="100%" alt="Nihongo Quest — Belajar Jepang, tanpa batas koneksi." /></a>
 
@@ -43,6 +42,8 @@ Proyek belajar, alat kreatif, dan kebutuhan sekolah. Pilihan berikut menunjukkan
 
 <a href="https://github.com/Ikyletwar/nihongoeditz"><img src="assets/project-nihongoeditz.svg" width="100%" alt="Nihongoeditz — Ruang untuk kreasi visual." /></a>
 
+<details>
+<summary><strong>Rincian enam proyek & tautan demo</strong></summary>
 
 | Project | Ringkasan | Tautan |
 |---|---|---|
@@ -53,10 +54,11 @@ Proyek belajar, alat kreatif, dan kebutuhan sekolah. Pilihan berikut menunjukkan
 | `AutoJadwal-SMKN1` | Pelacak jadwal dan direktori guru yang terhubung dengan papan jadwal sekolah. | [repo](https://github.com/Ikyletwar/AutoJadwal-SMKN1) · [live](https://ikyletwar.github.io/AutoJadwal-SMKN1/) |
 | `nilai-akhir-smk` | Kalkulator nilai berbobot, predikat, dan KKM dengan ekspor CSV. | [repo](https://github.com/Ikyletwar/nilai-akhir-smk) · [live](https://ikyletwar.github.io/nilai-akhir-smk/) |
 
+</details>
+
 ## 03 — Cara Kerja
 
 <img src="assets/process.svg" width="100%" alt="Pahami masalah, bangun versi kecil, lalu uji dan rapikan" />
-
 
 1. **Masalah dulu, solusi kemudian.** Repo berangkat dari kebutuhan nyata, bukan dari tutorial.
 2. **Statis sebelum server.** Kalau satu file HTML cukup, ya satu file HTML.
@@ -71,7 +73,6 @@ Proyek belajar, alat kreatif, dan kebutuhan sekolah. Pilihan berikut menunjukkan
 
 Stack dipilih sesuai kebutuhan proyek, bukan untuk menambah lapisan yang belum diperlukan.
 
-
 | | Layer | Yang dipakai |
 |:---:|---|---|
 | <img src="assets/icons/web.svg" width="18" height="18" alt="" /> | **Front-end** | HTML, CSS, JavaScript murni, Tailwind, mobile-first, GitHub Pages, Vercel |
@@ -79,7 +80,6 @@ Stack dipilih sesuai kebutuhan proyek, bukan untuk menambah lapisan yang belum d
 | <img src="assets/icons/shield.svg" width="18" height="18" alt="" /> | **RE & keamanan** | radare2, apktool, mitmproxy, analisis defensif, riset prompt |
 | <img src="assets/icons/tool.svg" width="18" height="18" alt="" /> | **Otomasi & AI** | Python CLI, GitHub Actions, Cerebras API, SPA bring-your-own-key |
 | <img src="assets/icons/arrow.svg" width="18" height="18" alt="" /> | **Model aplikasi** | Static-first, PWA/offline-first, localStorage, Express/SQLite, Room |
-
 
 ## 05 — Catatan & arah berikutnya
 
@@ -273,7 +273,6 @@ Tautan dari metadata publik GitHub dan konfigurasi Pages. Daftar ini bukan hasil
 <!-- /AUTO:INDEX -->
 
 </details>
-
 
 ## 08 — Kontak
 

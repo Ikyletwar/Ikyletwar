@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-label="Computer Class: Ruang digital XI TJKT 1. Profil siswa, jadwal, galeri, dan identitas kelas dalam satu tempat."><style>text{font-family:Arial,Helvetica,sans-serif;fill:#252b27}.label{font-size:17px;letter-spacing:3px;fill:#647264}.title{font-family:Georgia,serif;font-size:46px}.body{font-size:22px;fill:#555e54}</style><rect width="1200" height="284" fill="#f4f1eb"/><path d="M40 60H1160M40 250H1160" stroke="#d4d0c6"/><text x="40" y="43" class="label">03 / SELECTED WORK</text><text x="1160" y="43" text-anchor="end" class="label">WEB / SCHOOL</text><text x="40" y="128" class="title" style="font-size:54px">Computer Class</text><text x="40" y="177" class="body" style="font-size:26px">Ruang digital XI TJKT 1.</text><text x="40" y="215" class="body">Profil siswa, jadwal, galeri, dan identitas kelas dalam satu tempat.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="Computer Class — Profil siswa, jadwal, dan galeri kelas. Ruang digital untuk XI TJKT 1.">
+  <rect width="1200" height="252" fill="#f4f1eb"/>
+  <path d="M40 251H1160" stroke="#d4d0c6"/>
+  <text x="40" y="43" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="2" fill="#647264">03 / WEB / SCHOOL</text>
+  <text x="37" y="111" font-family="Georgia,serif" font-size="53" letter-spacing="-1" fill="#252b27">Computer Class</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#555e54">
+    <text x="40" y="160">Profil siswa, jadwal, dan galeri kelas.</text>
+    <text x="40" y="195">Ruang digital untuk XI TJKT 1.</text>
+  </g>
+  <path d="M795 25h365v202H795z" fill="#252e27"/>
+  <g fill="none" stroke="#7d8c7b" stroke-width="1.5"><rect x="837" y="49" width="292" height="154" rx="5"/><path d="M837 80h292M931 80v123M1030 80v123M837 141h292"/><circle cx="854" cy="65" r="3" fill="#88967f"/><circle cx="867" cy="65" r="3" fill="#88967f"/><path d="M856 105h54M856 118h35M950 105h54M1050 105h54M950 166h54M1050 166h54"/><rect x="855" y="158" width="56" height="26" fill="#647264" stroke="none"/></g>
+</svg>

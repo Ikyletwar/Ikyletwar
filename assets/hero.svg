@@ -3,6 +3,10 @@
   <path d="M64 48H1136M64 251H1136" stroke="#d4d0c6"/>
   <path d="M64 48h52" stroke="#6e796b" stroke-width="3"/>
   <text x="64" y="85" fill="#667163" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3">PORTFOLIO / MALUKU TENGAH</text>
+  <circle cx="1050" cy="151" r="60" fill="none" stroke="#d4d0c6"/>
+  <circle cx="1050" cy="151" r="41" fill="none" stroke="#d4d0c6"/>
+  <path d="M975 151H1125M1050 76V226" stroke="#d4d0c6"/>
+  <circle cx="1050" cy="151" r="7" fill="#647264"/>
   <text x="60" y="188" fill="#252b27" font-family="Georgia, 'Times New Roman', serif" font-size="100" letter-spacing="-4">Hizkia Letwar<tspan fill="#788677">.</tspan></text>
   <text x="64" y="231" fill="#555e54" font-family="Arial, Helvetica, sans-serif" font-size="26">Membuat hal sederhana yang berguna.</text>
   <text x="1136" y="275" text-anchor="end" fill="#667163" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">WEB · PWA · ANDROID</text>
