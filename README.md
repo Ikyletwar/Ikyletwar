@@ -185,8 +185,8 @@ Tautan dari metadata publik GitHub dan konfigurasi Pages. Daftar ini bukan hasil
 | Repo | Bahasa | ★ | Live | Update |
 |---|---|---:|---|---|
 | [`skyglide-mount-olympus`](https://github.com/Ikyletwar/skyglide-mount-olympus) | HTML | 0 | [live](https://ikyletwar.github.io/skyglide-mount-olympus/) | 30m lalu |
-| [`freeride-descent`](https://github.com/Ikyletwar/freeride-descent) | HTML | 0 | [live](https://ikyletwar.github.io/freeride-descent/) | 30m lalu |
-| [`eclipse-tokyo`](https://github.com/Ikyletwar/eclipse-tokyo) | HTML | 0 | [live](https://ikyletwar.github.io/eclipse-tokyo/) | 30m lalu |
+| [`freeride-descent`](https://github.com/Ikyletwar/freeride-descent) | HTML | 0 | [live](https://ikyletwar.github.io/freeride-descent/) | 31m lalu |
+| [`eclipse-tokyo`](https://github.com/Ikyletwar/eclipse-tokyo) | HTML | 0 | [live](https://ikyletwar.github.io/eclipse-tokyo/) | 31m lalu |
 | [`saltline`](https://github.com/Ikyletwar/saltline) | HTML | 0 | [live](https://ikyletwar.github.io/saltline/) | 31m lalu |
 | [`cinderwatch`](https://github.com/Ikyletwar/cinderwatch) | HTML | 0 | [live](https://ikyletwar.github.io/cinderwatch/) | 31m lalu |
 | [`bara-labs`](https://github.com/Ikyletwar/bara-labs) | TypeScript | 0 | — | 1j lalu |
